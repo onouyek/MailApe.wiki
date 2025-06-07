@@ -28,25 +28,6 @@ MailApe is a Django web application that enables users to create and manage mail
 - [Module Structure](Architecture-Module-Structure) - Code organization and dependencies
 - [Data Flow](Architecture-Data-Flow) - How data moves through the system
 
-### Development
-
-- [Local Development](Development-Guides-Local-Development) - Running locally
-- [Code Styles](Development-Guides-Code-Styles) - Coding conventions and style guide
-- [Testing Strategy](Testing-Testing-Strategy) - Testing approach
-
-### Deployment
-
-- [Build Process](Deployment-Build-Process) - How to build the project
-- [Configuration](Deployment-Configuration) - Environment configuration
-- [Infrastructure](Deployment-Infrastructure) - Infrastructure requirements
-- [Deployment Guide](Deployment-Deployment-Guide) - Deployment procedures
-
-### Security
-
-- [Authentication](Security-Authentication) - User authentication implementation
-- [Authorization](Security-Authorization) - Access control
-- [Security Best Practices](Security-Security-Best-Practices) - Secure coding guidelines
-
 ## Key Resources
 
 - **Repository**: [GitHub Repository](https://github.com/onouek/MailApe)
